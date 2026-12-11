@@ -52,8 +52,7 @@
 
 * **Proteus 시뮬레이션 구동 영상:** https://youtu.be/rsIZ9pHB1M4?si=tRodSQwEqVcaqOBA
 * **Nucleo-F103RB 실보드 + AD2 계측 영상:** https://youtu.be/u_F-vJi_UlI?si=8wLUm5qbCHmHKg2D
-* **공개 방식:** 비공개 업로드 후 `sckim@hknu.kr` 계정 공유 완료
-
+* **공개 방식:** 비공개 업로드 후 링크 공유
 ---
 
 ## 4. 시뮬레이션(`STM32F103C8`) 및 실보드(`STM32F103RB`) 비교 및 한계 분석
